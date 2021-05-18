@@ -1,6 +1,6 @@
 Welcome to the GenomeAnalysisVT2021 wiki!
 
-#Project Plan (draft)
+# Project Plan (draft)
 
 ● What is the aim of your project? What question(s) do you want to answer with your
 research?
@@ -29,10 +29,10 @@ There will be a lot of sequence data, single and paired end, which are to be org
 ● How will you organize your data? (see “Project Organization”)
 All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files shiuld be as informative as possible, and spaces should be avoided.
 
-#Goals
+# Goals
 
-#Analysis
-##$Progress so far:
+# Analysis
+## Progress so far:
 
 ### 1. Illumina:
 - FastQC
