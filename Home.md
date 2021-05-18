@@ -35,7 +35,6 @@ All metadata needs to kept to ensure the best reproducibility possible, with str
 
 ## CANU
 - Correct, trim and assembly with Canu (preprocessing step)
-//## Progress so far:
 
 ### 1. Illumina:
 - FastQC
