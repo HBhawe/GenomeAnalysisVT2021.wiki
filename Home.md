@@ -32,7 +32,10 @@ All metadata needs to kept to ensure the best reproducibility possible, with str
 # Goals
 
 # Analysis
-## Progress so far:
+
+## CANU
+- Correct, trim and assembly with Canu (preprocessing step)
+//## Progress so far:
 
 ### 1. Illumina:
 - FastQC
@@ -48,7 +51,6 @@ All metadata needs to kept to ensure the best reproducibility possible, with str
 
 
 ### 3. PacBio:
-- Correct, trim and assembly with Canu (preprocessing step)
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
 - Assembly annotation with Prokka (Completed). Visualise with Artemis (Java issues on uppmax and locally)
