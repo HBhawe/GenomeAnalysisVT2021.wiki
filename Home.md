@@ -32,22 +32,22 @@ All metadata needs to kept to ensure the best reproducibility possible, with str
 #Goals
 
 #Analysis
-Progress so far:
+##$Progress so far:
 
-1. Illumina:
+### 1. Illumina:
 - FastQC
 -Trimmomatic   (Both these steps are preprocessing)
 - Assembly with Spades (error) - troubleshoot (error 255 maybe memory error. Added -m 64 flag)
 - Fixed error with -s flag to show single unpaired reads
 
 
-2. Nanopore:
+###2. Nanopore:
 - Canu trim, correct and assemble (ran into errors) - troubleshoot (low coverage errors).
 -Could not fix errors with Nanopore due to low coverage.
 - Decided to switch to hybrid long + short reads with Illumina + Nanopore.
 
 
-3. PacBio:
+### 3. PacBio:
 - Correct, trim and assembly with Canu (preprocessing step)
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
@@ -62,12 +62,12 @@ Progress so far:
 - Run DESeq2 with both htseq files.
 
 
-4. Hybrid Assembly (Illumina + Nanopore):
+### 4. Hybrid Assembly (Illumina + Nanopore):
 - Quality checking, trimming, matching and assembly with Spades. (Completed)
 - Assembly evaluation with quast and MUMmer. (Output for MUMmer in mummer_output.txt)
 Quast done
 
 
-5. Assembly improvement: Illumina BWA map to PacBio, and then pilon to improve assembly.
+### 5. Assembly improvement: Illumina BWA map to PacBio, and then pilon to improve assembly.
 
 #Discussion
