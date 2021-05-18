@@ -27,7 +27,7 @@ work and manage your available space!)
 There will be a lot of sequence data, single and paired end, which are to be organised and run analyses on. Space required will be high due to the big sizes of the genomic files.
 
 ● How will you organize your data? (see “Project Organization”)
-All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files shiuld be as informative as possible, and spaces should be avoided.
+All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
 
 # Goals
 
