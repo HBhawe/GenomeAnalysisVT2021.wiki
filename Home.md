@@ -41,7 +41,7 @@ All metadata needs to kept to ensure the best reproducibility possible, with str
 - Fixed error with -s flag to show single unpaired reads
 
 
-###2. Nanopore:
+### 2. Nanopore:
 - Canu trim, correct and assemble (ran into errors) - troubleshoot (low coverage errors).
 -Could not fix errors with Nanopore due to low coverage.
 - Decided to switch to hybrid long + short reads with Illumina + Nanopore.
