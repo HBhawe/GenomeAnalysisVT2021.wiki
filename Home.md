@@ -37,6 +37,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 ## Assembly Evaluation
 - Software: Quast.
 - Reads in the assembled genome and creates multiple file with detailed statistics about the genome.
+
 ![Quast report](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG)
 - As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
