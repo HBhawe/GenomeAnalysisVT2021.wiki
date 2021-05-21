@@ -34,6 +34,11 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - Correct, trim and assembly with Canu (preprocessing step)
 - This counts as the preprocessing step of the data, wherein we have to verify the integrity and accuracy of the data before we proceed with our research problem, in order to get the most accurate results.
 
+## Assembly Evaluation
+- Software: Quast.
+- Reads in the assembled genome and creates multiple file with detailed statistics about the genome.
+![Quast report] (https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG)
+
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
