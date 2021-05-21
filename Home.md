@@ -7,6 +7,7 @@ research?
 - The aim of the project is to reproduce and confirm for myself the results of the paper provided so as to get a better understanding of bioinformatics workflows and real world data and analyses. 
 - With the research, the hope is to answer the question regarding the genes which cause pathogenesis of E.faecium in humans. E.faecium cases bloodstream infections.
 
+
 ● What type of analyses will you perform in order to answer these questions? And in
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
 can you identify any analyses that will require longer times?
@@ -14,6 +15,7 @@ can you identify any analyses that will require longer times?
 - We can use the following softwares: Trimmomatic, Spades, Canu, Quast, MUMmerplot, BCFTools, Prokka, BWA, Htseq and Deseq2.
 - There can be time bottlenecks with a few softwares i.e. Trimmomatic can pose a bottleneck as it takes about 50 min per file, and my paper has 7-8 files. 
 - The Htseq software can act as a bottleneck as well as it takes anywhere between 2-7 hours for paired-end reads. 
+
 
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
@@ -25,6 +27,7 @@ running all the softwares so you can start to analyze the data?
 store the data? (You might not know that in advance, but pay attention to this as you
 work and manage your available space!)
 - There will be a lot of sequence data, single and paired end, which are to be organized and run analyses on. Space required will be high due to the big sizes of the genomic files.
+
 
 ● How will you organize your data? (see “Project Organization”)
 - All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
