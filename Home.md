@@ -2,10 +2,10 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 # Project Plan
 
-    ● What is the aim of your project? What question(s) do you want to answer with your
+● What is the aim of your project? What question(s) do you want to answer with your
 research?
     * The aim of the project is to reproduce and confirm for myself the results of the paper provided so as to get a better understanding of bioinformatics workflows and real world data and analyses. 
-- With the research, the hope is to answer the question regarding the genes which cause pathogenesis of E.faecium in humans. E.faecium cases bloodstream infections.
+    - With the research, the hope is to answer the question regarding the genes which cause pathogenesis of E.faecium in humans. E.faecium cases bloodstream infections.
 
 
 ● What type of analyses will you perform in order to answer these questions? And in
