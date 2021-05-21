@@ -38,6 +38,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - Software: Quast.
 - Reads in the assembled genome and creates multiple file with detailed statistics about the genome.
 ![Quast report](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG)
+- As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
