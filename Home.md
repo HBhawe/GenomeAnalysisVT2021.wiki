@@ -14,19 +14,15 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - The Htseq software can act as a bottleneck as well as it takes anywhere between 2-7 hours for paired-end reads. 
 
 
-● What is the time frame for your project? Can you define some time checkpoints for
-when you should have finished certain analyses? When do you need to have finished
-running all the softwares so you can start to analyze the data?
+● _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
 - The timeframe for the project is roughly a month and a half including processing, evaluation and analysis. The Quality checks, trimming and assembly should be done by the 1st deadline so as to ensure ample time to run any extra analyses and evaluate results. The software stage should be over within a month so as to ensure atleast 15 days for analysis and evalation of data.
 
 
-● What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
+● _What types of data will you be handling? How much space do you need in order tostore the data? (You might not know that in advance, but pay attention to this as you work and manage your available space!)_
 - There will be a lot of sequence data, single and paired end, which are to be organized and run analyses on. Space required will be high due to the big sizes of the genomic files.
 
 
-● How will you organize your data? (see “Project Organization”)
+● _How will you organize your data? (see “Project Organization”)_
 - All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
 
 # Goals
