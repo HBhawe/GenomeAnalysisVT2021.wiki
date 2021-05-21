@@ -27,10 +27,12 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 # Goals
 
-# Analysis
+# Basic Analyses
 
-## CANU
+## Genome Assembly with Pacbio Reads
+- Software used was Canu. It takes in the raw fastq reads, corrects them, trims them and then assembles the relevant genome.
 - Correct, trim and assembly with Canu (preprocessing step)
+- This counts as the preprocessing step of the data, wherein we have to verify the integrity and accuracy of the data before we proceed with our research problem, in order to get the most accurate results.
 
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
