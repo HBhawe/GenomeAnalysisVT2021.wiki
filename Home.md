@@ -40,6 +40,13 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 ![Quast report](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG)
 - As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
+## Assembly annotation
+
+## Synteny comparison
+
+## RNA-seq alignment against assembly
+
+## Differential expression analysis
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
