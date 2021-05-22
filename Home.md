@@ -54,6 +54,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 ![ACT Synteny Comparison](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/ACT_Durans.png)
 
+- The colour scheme shows us the regions of similarity. The red sections indicate areas where the genomes are oriented similarly i.e. are syntenous, while the blue sections show opposite orientations.
 ## RNA-seq alignment against assembly
 
 ## Differential expression analysis
