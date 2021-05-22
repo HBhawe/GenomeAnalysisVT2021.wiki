@@ -47,6 +47,10 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
 
 ## Synteny comparison
+- For synteny comparison, we have to check the genome against a closely related genome.
+- For this analysis, _Enterococcus Durans_ was chosen based on the NCBI Taxonomy Browser. An alternative organism that can be chosen is _Enterococcus Faecalis_.
+- To check the synteny, an alignment file is needed, which can be obtained using command line BLAST with the correct options (-outfmt 6 to create compatible files)
+- ACT (Artemis) software displays the various genes present on the genomes and marks them using a red and blue colour scheme.
 
 ## RNA-seq alignment against assembly
 
