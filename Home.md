@@ -52,6 +52,8 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - To check the synteny, an alignment file is needed, which can be obtained using command line BLAST with the correct options (-outfmt 6 to create compatible files)
 - ACT (Artemis) software displays the various genes present on the genomes and marks them using a red and blue colour scheme.
 
+![ACT Synteny Comparison](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/ACT_Durans.png)
+
 ## RNA-seq alignment against assembly
 
 ## Differential expression analysis
