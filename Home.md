@@ -55,6 +55,9 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 ![ACT Synteny Comparison](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/ACT_Durans.png)
 
 - The colour scheme shows us the regions of similarity. The red sections indicate areas where the genomes are oriented similarly i.e. are syntenous, while the blue sections show opposite orientations.
+- As we can see, there are more red sections than blue, so we can say that our assembled genome for _Enterococcus Faecium_ is relatively conserved and possesses a moderate degree of synteny.
+
+
 ## RNA-seq alignment against assembly
 
 ## Differential expression analysis
