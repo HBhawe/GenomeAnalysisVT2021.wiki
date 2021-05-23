@@ -1,4 +1,4 @@
-Welcome to the GenomeAnalysisVT2021 wiki!
+# Welcome to the GenomeAnalysisVT2021 wiki!
 
 # Paper chosen for Study
 - The research question posed in the paper was to find the genes determining the growth of Vancomycin-resistant Enteroccus Faecium in human serum.
