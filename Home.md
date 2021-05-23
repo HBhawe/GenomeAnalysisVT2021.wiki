@@ -1,5 +1,8 @@
 Welcome to the GenomeAnalysisVT2021 wiki!
 
+# Paper chosen for Study
+- Zhang X, de Maat V, Guzmán Prieto AM, Prajsnar TK, Bayjanov JR, de Been M, Rogers MRC, Bonten MJM, Mesnage S, Willems RJL, van Schaik W. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics. 2017 Nov 21;18(1):893. doi: 10.1186/s12864-017-4299-9. PMID: 29162049; PMCID: PMC5699109. 
+
 # Project Plan
 
 ● _What is the aim of your project? What question(s) do you want to answer with your research?_
