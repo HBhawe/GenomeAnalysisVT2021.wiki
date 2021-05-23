@@ -79,7 +79,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 ![DESeq filtered result based on p-value < 0.05](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Deseq_result.PNG)
 
 - As we can see from the DESeq result, 39% of the genes are up-regulated while 39% of the genes are down-regulated and the remaining genes stay at the same level of expression.
-- We can graph these values to give a more easier to understand the data.
+- We can graph these values to give a more easier way to understand the data.
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
 
