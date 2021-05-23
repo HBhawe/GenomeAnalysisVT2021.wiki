@@ -3,7 +3,7 @@
 # Paper chosen for Study
 - The research question posed in the paper was to find the genes determining the growth of Vancomycin-resistant Enteroccus Faecium in human serum.
 - E. faecium is a bacterium present in the human gut that can result in opportunistic blood infections in patients with compromised immunities.
-- Samples were collected from a hospital in Utrecht, Netherlands in 2000 and were sequenced with Illumina, Nanopore and PacBio technologies.
+- Samples were collected from a hospital in Utrecht, Netherlands and were sequenced with Illumina, Nanopore and PacBio technologies.
 - Reference: Zhang X, de Maat V, Guzmán Prieto AM, Prajsnar TK, Bayjanov JR, de Been M, Rogers MRC, Bonten MJM, Mesnage S, Willems RJL, van Schaik W. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics. 2017 Nov 21;18(1):893. doi: 10.1186/s12864-017-4299-9. PMID: 29162049; PMCID: PMC5699109. 
 
 ***
