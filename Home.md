@@ -170,7 +170,49 @@ would you tackle that problem?
 - How can you evaluate the quality of the obtained functional annotation?
 - How comparable are the results obtained from two different structural annotation
 softwares?
-Homology
+
+### Homology Search
+
+- How relevant is the output format that you choose?
+- How do the resulting hits vary when you change the minimum e-value?
+- How is the alignment score calculated?
+- How important is the number of threads when you blast against a database, or
+against a particular sequence?
+
+### Mapping
+- What percentage of your reads map back to your contigs? Why do you think that
+is?
+- What potential issues can cause mRNA reads not to map properly to genes in the
+chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects?
+- What percentage of reads map to genes?
+- How many reads do not map to genes? What does that mean? How does that
+relate to the type of sequencing data you are mapping?
+- What do you interpret from your read coverage differences across the genome?
+- Do you see big differences between replicates?
+
+### Post-mapping analyses
+- What is the structure of a SAM file, and how does it relate to a BAM file?
+- What is the structure of vcf and bcf files?
+- How many SNPs and INDELs do you get?
+- How is the quality of those variants?
+- What is the difference between the variant quality, the mapping quality and the
+fastq quality?
+- How are these variantes distributed along the genome?
+
+### Read Counting
+- What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed?
+
+### Expression analyses
+- If your expression results differ from those in the published article, why could it be?
+- How do the different samples and replicates cluster together?
+- What effect and implications has the p-value selection in the expression results?
+- What is the q-value and how does it differ from the p-value? Which one should you
+use to determine if the result is statistically significant?
+- Do you need a normalization step? What would you normalize against? Does
+DESeq do it?
+- What would you do to increase the statistical power of your expression analysis?
 ***
 # Conclusion & Discussion
 - In conclusion, we can see that in this project, I got an equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
