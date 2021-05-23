@@ -124,7 +124,7 @@
 > These questions have been answered depending on the software used.
 
 
-### Assembly
+### DNA Assembly
 - What information can you get from the plots and reports given by the assembler (if
 you get any)?
   - We can get the quality reports of the data as well as logs for the assembler. Canu also has multiple intermediate files which show the unitigs and a sequence 'store' which includes read lengths and logs etc. 
@@ -141,10 +141,13 @@ benefits of choosing a small kmer? And a big k-mer?
   - A k-mer is a set of k bases in a DNA sequence. It allows us to divide the sequence into multiple k size chunks. Choosing a k-mer varies based on the sensitivity and specificity we need. a k=1 mer is very popular as it is basically a GC analysis. Many tools use k=31 as it can be easily translated into 64 bit systems. 31-mers are specific enough for mammalian and bacterial genomes. Using smaller k-mer sizes gives us more overlap between sequences which may not be efficient. The benefit of using a smaller k-mer is that it is more specific to the sequence. Larger k-mers cause saturation.
 - Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
-  - The read-correction step is 
+  - The read-correction step is performing quality checks on the reads in order to create the most accurate possible assembly. It checks the reads and corrects and trims any possible adapters or wrong bases. It uses the consensus sequence of the reads to correct the errors.
 - How different do different assemblers perform for the same data?
-  - Can you see any other letter apart from AGTC in your assembly? If so, what are
+  - Different assemblers have different methods of creating assemblies based on read correction and trimming. Canu processes the reads, checks for errors and trims the reads before assembling the reads. Assemblers also have different memory requirements based on the type of data involved.
+  - Inspite of these differences, most of the time the results from different assemblers are pretty similar.
+- Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
+  - I cannot see any other letters except AGTC in my assembly.
 ***
 # Conclusion & Discussion
 - In conclusion, we can see that in this project, I got a equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
