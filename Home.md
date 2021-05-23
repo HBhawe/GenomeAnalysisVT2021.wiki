@@ -124,7 +124,7 @@
 > These questions have been answered depending on the software used.
 
 
--Assembly
+- Assembly
   - What information can you get from the plots and reports given by the assembler (if
 you get any)?
   - What intermediate steps generate informative output about the assembly?
