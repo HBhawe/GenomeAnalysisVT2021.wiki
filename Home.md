@@ -113,7 +113,9 @@
 - MUMmerplot used for extra assembly evaluation.
 - It tells us how the genome assembly for PacBio reads compares to a reference genome for E.faecium.
 
-![MUMmerplot](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/mummer_output.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/mummer_output.png">
+</p>
 
 - As we can see, the solid red line covers a large chunk of our reference and query sequences, which means that our assembled genome is largely accurate. The red dots show possible alternate bases than can exist. 
 - MUMmerplot can also be used for identifying SNP's between closely related genomes.
