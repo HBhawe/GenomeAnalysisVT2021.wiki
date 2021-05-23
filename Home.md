@@ -59,6 +59,9 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 
 ## RNA-seq alignment against assembly
+- Before aligning the RNA-seq reads, the assembled genome needs to be indexed. This is done to ensure that the workflow is more efficient. Instead of going through the whole genomic file, which can be very large in size, an indexed genome creates multiple files which make it easier to access the genomic features. This is done through BWA (software).
+- Aligning the RNA-seq reads to the assembled genome through bwa-mem. This creates bam files, which further need to be indexed.
+- The indexing of the alignment files has to be done for further steps in the workflow.
 
 ## Differential expression analysis
 ### 1. PacBio:
