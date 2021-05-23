@@ -53,7 +53,7 @@
 - As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
 <p align="center">
-  <img width="460" height="300" src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG">
+  <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG">
 </p>
 
 ## Assembly annotation
