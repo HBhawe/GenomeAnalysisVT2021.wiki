@@ -97,6 +97,9 @@
 - Oxford Nanopore is one of the new long read sequencing technologies which has a 5-10% error rate.
 - A combination of both kinds of sequencing technologies can give us more accurate bases and in turn, improve the quality of the genome assembly.
 - The program _Spades.py_ was used to create the assembly. It automatically reads and corrects errors before assembling the genome.
+- To double check this assembly, quast was used to perform a quality assessment on the hybrid assembly.
+
+![Hybrid Assembly Quality](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG)
 
 ## Assembly Evaluation (Extra steps)
 - MUMmerplot used for extra assembly evaluation.
