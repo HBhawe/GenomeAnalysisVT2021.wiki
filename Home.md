@@ -49,12 +49,10 @@
 - Software: Quast.
 - Reads in the assembled genome and creates multiple file with detailed statistics about the genome.
 
-![Quast report](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG)
-- As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG">
 </p>
+- As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
 ## Assembly annotation
 - Structural and functional annotation is a necessary component of genome analysis in order to find out the functions of certain genes, and using these to reach necessary conclusions about gene expression.
@@ -71,7 +69,9 @@
 - ACT (Artemis) software displays the various genes present on the genomes and marks them using a red and blue colour scheme.
 
 ![ACT Synteny Comparison](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/ACT_Durans.png)
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/ACT_Durans.PNG">
+</p>
 - The colour scheme shows us the regions of similarity. The red sections indicate areas where the genomes are oriented similarly i.e. are syntenous, while the blue sections show opposite orientations.
 - As we can see, there are more red sections than blue, so we can say that our assembled genome for _Enterococcus Faecium_ is relatively conserved and possesses a moderate degree of synteny.
 
