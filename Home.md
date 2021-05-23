@@ -107,6 +107,7 @@
 
 ![Hybrid Assembly Quality](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG)
 
+
 ## Assembly Evaluation (Extra steps)
 - MUMmerplot used for extra assembly evaluation.
 - It tells us how the genome assembly for PacBio reads compares to a reference genome for E.faecium.
