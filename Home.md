@@ -8,7 +8,7 @@
 
 # Project Plan
 
-* * 
+* * _What is the aim of your project? What question(s) do you want to answer with your research?_
 ***
 _What is the aim of your project? What question(s) do you want to answer with your research?_
 * The aim of the project is to reproduce and confirm for myself the results of the paper provided so as to get a better understanding of bioinformatics workflows and real world data and analyses. 
