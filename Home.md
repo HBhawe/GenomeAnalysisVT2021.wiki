@@ -47,6 +47,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
 
 ## Synteny comparison
+- Synteny is defined as the collinearity of genes across closely related genomes i.e. if they are in the same/similar position on the genome.
 - For synteny comparison, we have to check the genome against a closely related genome.
 - For this analysis, _Enterococcus Durans_ was chosen based on the NCBI Taxonomy Browser. An alternative organism that can be chosen is _Enterococcus Faecalis_.
 - To check the synteny, an alignment file is needed, which can be obtained using command line BLAST with the correct options (-outfmt 6 to create compatible files)
