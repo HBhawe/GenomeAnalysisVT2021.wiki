@@ -163,56 +163,66 @@ a priori?
   - Features from coding sequences like exons, tRNA's and rRNA's. For the features it identifies, it provides an accession number for the relevant database as well as a tag if it is ab-initio. It also provides a name/function for the predicted protein.
 - How many features of each kind are detected in your contigs? Do you detect the
 same number of features as the authors? How do they differ?
-  - There are hundreds of CDS features, including exons and predicted hypothetical proteins. There are only a few predicted tRNA's and rRNA's. It is close to the same amount as the authors but the authors have less hypothetical proteins in their annotation.
+  - There are hundreds of CDS features, including exons and predicted hypothetical proteins. There are only a few predicted tRNA's and rRNA's. The authors of the paper I have chosen have provided accession numbers for the genome wide annotation on NCBI CP014529 – CP014535. On inspecting this data, I can say that the annotation they have obtained is similar to the annotation for my assembly. It contains a lot of ab initio predictions of proteins. According to their annotation, they have approximately 1000 ab initio predictions which is very close to the number my annotation has.
 - How many genes are annotated as ‘hypothetical protein’? Why is that so? How
 would you tackle that problem?
-  - A large number of genes are tagged as hypothetical proteins. It might be as there may not an adequately research 
+  - A large number of genes are tagged as hypothetical proteins. It might be as there may not be an adequate amount of research conducted on this organism and related organisms. We can tackle this problem by conducting genome wide studies of these proteins and trying to find functions for these sequences.
 - How can you evaluate the quality of the obtained functional annotation?
+  - We can evaluate the quality of the functional annotation by comparing against other genomes of the same species. Another method is to check the reference sequence of this organism from NCBI and visualise the sequences using a software like Artemis.
 - How comparable are the results obtained from two different structural annotation
 softwares?
+  - On trying web based EggNOGMapper, I got errors and it resulted in a blank annotation file.
 
 ### Homology Search
 
 - How relevant is the output format that you choose?
+  - The output format for BLAST is important as it can change with the next step in the workflow. In my case, I needed a .crunch outfile for my BLAST comparison so I used the -outfmt flag with the parameter value of 6. Depending on the output, we can visualise the BLAST files in different ways that might be easier to read.
 - How do the resulting hits vary when you change the minimum e-value?
+  - The optimal e-value should be as close to 0 as possible. On changing this minimum e-value, we can get incorrect or inaccurate hits for our query sequence. This can cause accuracy issues down the line depending on the analysis required.
 - How is the alignment score calculated?
+  - Alignment scoring has its own matrix calculations i.e. PAM and BLOSUM. These methods change how the alignment is scored based on gaps, mismatches and matches. These scoring matrices calculate the value for each base and then display the final value for the whole sequence as the alignment score.
 - How important is the number of threads when you blast against a database, or
 against a particular sequence?
+  - For larger genomes and databases, more threads can be required to get faster results. We can use the num_threads flag to set the amount of CPU threads being used. This is mainly to increase performance of the BLAST search and be more time-efficient.
 
 ### Mapping
-- What percentage of your reads map back to your contigs? Why do you think that
-is?
+- What percentage of your reads map back to your contigs? Why do you think that is?
+  - BWA does not give advanced statistics like this, but it can give us read statistics. It read in nearly 3Mb of reads according to the log file. 3Mb is almost 95% of my assembled genome.
 - What potential issues can cause mRNA reads not to map properly to genes in the
 chromosome? Do you expect this to differ between prokaryotic and eukaryotic
 projects?
+  - mRNA's are more difficult to map 
 - What percentage of reads map to genes?
+  - One of my RNA reads covers nearly 75% of my sequence. So only a few reads can map to the genes.
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
+  - As we are using long read sequencing (PacBio), there might be discrepancies in read mapping due to the way it works. There might be sections that are missed.
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
 
 ### Post-mapping analyses
 - What is the structure of a SAM file, and how does it relate to a BAM file?
-- What is the structure of vcf and bcf files?
-- How many SNPs and INDELs do you get?
-- How is the quality of those variants?
-- What is the difference between the variant quality, the mapping quality and the
-fastq quality?
-- How are these variantes distributed along the genome?
+  - A SAM file is a sequence alignment file which contains a header with the query name and various other quality parameters as well as the sequence in question. The relation between SAM and BAM is that they are basically the same, but BAM is the binary version of the SAM i.e. machine readable.
 
 ### Read Counting
 - What is the distribution of the counts per gene? Are most genes expressed? How
 many counts would indicate that a gene is expressed?
+  - The distribution of the gene counts is varied across the genome. This is due to the fact that the genes are only expressed at the location at which they have a function. eg. Birds, the genes which govern wing formation are only expressed under certain conditions and depending on the location of the gene. Most genes are expressed in the genome. The higher the count is for a gene, the more reads that show that is expressed. To find the exact value of the gene expression count, we need to make use of multiple parameters like RPM, FPKM and TPM.
 
 ### Expression analyses
 - If your expression results differ from those in the published article, why could it be?
+  - My expression results differ from the article. This can be due to the software used, the flags as well as the type of data used. I have used only the Pacbio reads to create the genome assembly, the authors will have used all the reads (Pacbio, Illumina and Nanopore) and piled them up to create a better assembly. This can lead to slight differences in the consensus assembly and can affect RNA read mapping and feature counting.
 - How do the different samples and replicates cluster together?
 - What effect and implications has the p-value selection in the expression results?
+  - The p-value is an effective test statistic which can help us filter out non-significant expression. Using different p-value thresholds can give us different values of up- and down-regulation.
 - What is the q-value and how does it differ from the p-value? Which one should you
 use to determine if the result is statistically significant?
+  - The q-value in statistics is a value used to test for false positivity in statistical data. It is used as an extension to the p-value as some values accepted using the p-test can still be false positives. We should ideally use the q-value to test whether a result is statistically significant in order to improve accuracy as well.
 - Do you need a normalization step? What would you normalize against? Does
 DESeq do it?
+  - We can use a normalization step in DESeq to increase the statistical power. We usually normalise against the log2FoldChange value as this value tells us how the gene is being expressed. It is optional to use LFC shrinkage using apelgm as a normalisation step. In this case, the result before normalisation is nearly identical to the one after, so we can make the assumption that DESeq has a built-in normalisation step.
 - What would you do to increase the statistical power of your expression analysis?
+  - In order the increase the statistical power of my analysis, I would increase the number of biological replicates during the RNA reads phase in order to increase accuracy. More replicates would also mean that the RNA mapping would be better overall.
 ***
 # Conclusion & Discussion
 - In conclusion, we can see that in this project, I got an equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
