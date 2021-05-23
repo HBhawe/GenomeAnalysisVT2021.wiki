@@ -64,6 +64,14 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - The indexing of the alignment files has to be done for further steps in the workflow.
 
 ## Differential expression analysis
+- Differential expression analysis is a method to find up-regulation and down-regulation of genes, through which we can find the phenotypic changes between organisms and how they are expressed.
+- Gene counts are needed to check the differential expression; HTSEQ takes us in the input files from the RNA read alignment and uses those to output a file with the counts of genes in the RNA reads.
+- These gene counts are important as they help us compare the two test groups: treated (Serum) and untreated (BH).
+- The gene count files are used by the R package DESeq2 to create plots and statistics about differentially expressed genes.
+- On further analysis, we can see how many genes are up-regulated and down-regulated based on their log Fold change value as well as the p-test statistic.
+- The log fold change statistic tells us the characteristic of the gene based on its gene count i.e. if we set the untreated as the reference, a positive value means that it is up-regulated in the treated data.
+- The p-test is used to filter out the genes which have significance based on a p-value of either 0.05 or 0.1 based on the research being conducted.
+
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
