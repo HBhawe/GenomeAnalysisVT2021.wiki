@@ -109,26 +109,4 @@
 
 ***
 
-### 1. PacBio:
-- Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
-- Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
-- Assembly annotation with Prokka (Completed). Visualise with Artemis (Java issues on uppmax and locally)
-- Created genome index with BWA.
-- Bwa mem to map RNA reads. Paired end ERR 1797972.
-- Htseq error at line 3227 (Error with GTF file)
-- Fixed GFF file error by removing FASTA sequences from line 3227 onwards.
-- Tested htseq-count with all 3 sets of paired ends reads in RNA_Seq_BH (worked with -t and -i options). Combined results of all three with awk '{ for(i=2; i<=NF;i++) j+=$i; print j; j=0 }' htseq_result_paired.txt > awk_data.txt, pr -mts' ' file1 file2, paste -d' ' file1 file2 and awk '{print $1, $NF}' htseq_test.txt > htseq_counts.txt
-- Used the same pipeline for RNA_Seq_Serum (results pending) -> RNA_map.sh, then paired_index.sh and htseq_paired.sh last
-- Blast efaecium contigs for synteny (pending) -> chosen enterococcus faecalis (might be too close for any meaningful result). Check genomes with ACT
-- Run DESeq2 with both htseq files.
-
-
-### 2. Hybrid Assembly (Illumina + Nanopore):
-- Quality checking, trimming, matching and assembly with Spades. (Completed)
-- Assembly evaluation with quast and MUMmer. (Output for MUMmer in mummer_output.txt)
-Quast done
-
-
-### 3. Assembly improvement: Illumina BWA map to PacBio, and then pilon to improve assembly.
-
 #Discussion
