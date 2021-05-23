@@ -83,7 +83,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
 
-#Extra Analyses
+# Extra Analyses
 
 ## Genome Assembly with Illumina and Nanopore reads
 - Illumina is a short read sequencing technology which is the most widely used sequencing technology used today due to its cost and accuracy.
