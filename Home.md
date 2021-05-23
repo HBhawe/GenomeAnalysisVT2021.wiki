@@ -127,14 +127,21 @@
 ### Assembly
 - What information can you get from the plots and reports given by the assembler (if
 you get any)?
+  - We can get the quality reports of the data as well as logs for the assembler. Canu also has multiple intermediate files which show the unitigs and a sequence 'store' which includes read lengths and logs etc. 
 - What intermediate steps generate informative output about the assembly?
+  - Many assemblers have intermediate steps that correct and trim the reads and can provide us with accuracy data for the assembly.
 - How many contigs do you expect? How many do you obtain?
+  - I expected 9-10 contigs for my genome as it was sequenced in Pacbio and was 3Mb long. Canu gave me 9 contigs for the assembly which is around as expected.
 - What is the difference between a ‘contig’ and a ‘unitig’?
+  - A contig is a set of reads that includes all the reads and leaves no gaps. Contigs are made up of multiple unitigs. Unitigs on the other hand are a type of contig which contains overlaps and is 'fully consistent' with the data.
 - What is the difference between a ‘contig’ and a ‘scaffold’?
+  - A scaffold is a set of one or more contigs with distances assigned to gaps between contigs.
 - What are the k-mers? What k-mer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big k-mer?
+  - A k-mer is a set of k bases in a DNA sequence. It allows us to divide the sequence into multiple k size chunks. Choosing a k-mer varies based on the sensitivity and specificity we need. a k=1 mer is very popular as it is basically a GC analysis. Many tools use k=31 as it can be easily translated into 64 bit systems. 31-mers are specific enough for mammalian and bacterial genomes. Using smaller k-mer sizes gives us more overlap between sequences which may not be efficient. The benefit of using a smaller k-mer is that it is more specific to the sequence. Larger k-mers cause saturation.
 - Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing?
+  - The read-correction step is 
 - How different do different assemblers perform for the same data?
   - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
