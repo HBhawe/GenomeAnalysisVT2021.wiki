@@ -33,7 +33,7 @@
 
 ***
 # Goals
-
+***
 # Basic Analyses
 
 ## Genome Assembly with Pacbio Reads
@@ -67,7 +67,6 @@
 - The colour scheme shows us the regions of similarity. The red sections indicate areas where the genomes are oriented similarly i.e. are syntenous, while the blue sections show opposite orientations.
 - As we can see, there are more red sections than blue, so we can say that our assembled genome for _Enterococcus Faecium_ is relatively conserved and possesses a moderate degree of synteny.
 
-
 ## RNA-seq alignment against assembly
 - Before aligning the RNA-seq reads, the assembled genome needs to be indexed. This is done to ensure that the workflow is more efficient. Instead of going through the whole genomic file, which can be very large in size, an indexed genome creates multiple files which make it easier to access the genomic features. This is done through BWA (software).
 - Aligning the RNA-seq reads to the assembled genome through bwa-mem. This creates bam files, which further need to be indexed.
@@ -89,6 +88,8 @@
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
 
+***
+
 # Extra Analyses
 
 ## Genome Assembly with Illumina and Nanopore reads
@@ -96,7 +97,6 @@
 - Oxford Nanopore is one of the new long read sequencing technologies which has a 5-10% error rate.
 - A combination of both kinds of sequencing technologies can give us more accurate bases and in turn, improve the quality of the genome assembly.
 - The program _Spades.py_ was used to create the assembly. It automatically reads and corrects errors before assembling the genome.
-
 
 ## Assembly Evaluation (Extra steps)
 - MUMmerplot used for extra assembly evaluation.
@@ -106,6 +106,8 @@
 
 - As we can see, the solid red line covers a large chunk of our reference and query sequences, which means that our assembled genome is largely accurate. The red dots show possible alternate bases than can exist. 
 - MUMmerplot can also be used for identifying SNP's between closely related genomes.
+
+***
 
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
