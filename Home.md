@@ -119,4 +119,5 @@
 - In conclusion, we can see that in this project, I got a equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
 - Biologically speaking. we can see that there is differential expression taking place between the Human serum and the BH medium, which further can be used to pinpoint the genes getting up- and down-regulated. The TN-seq data can be used for this purpose so that as researchers we can see the exact genes responsible for excess growth and apply this knowledge to prevent E.faecium from opportunistically attacking immunocompromised patients.
 - This research can be very valuable in medical fields and should be encouraged.
+- Trying to reproduce the steps as described in the paper has given me valuable experience in how a modern bioinformatics workflow is like.
 ***
