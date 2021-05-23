@@ -24,6 +24,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 ● _How will you organize your data? (see “Project Organization”)_
 - All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
+- Appropriate file trees for the project folders have been provided in the code section of this github repository under the file_tree folder.
 
 # Goals
 
