@@ -107,6 +107,9 @@
 
 ![Hybrid Assembly Quality](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG">
+</p>
 
 ## Assembly Evaluation (Extra steps)
 - MUMmerplot used for extra assembly evaluation.
