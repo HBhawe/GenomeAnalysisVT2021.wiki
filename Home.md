@@ -89,10 +89,14 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - Illumina is a short read sequencing technology which is the most widely used sequencing technology used today due to its cost and accuracy.
 - Oxford Nanopore is one of the new long read sequencing technologies which has a 5-10% error rate.
 - A combination of both kinds of sequencing technologies can give us more accurate bases and in turn, improve the quality of the genome assembly.
+- The program _Spades.py_ was used to create the assembly. It automatically reads and corrects errors before assembling the genome.
 
 
 ## Assembly Evaluation (Extra steps)
 - MUMmerplot used for extra assembly evaluation.
+- It tells us how the genome assembly for PacBio reads compares to a reference genome for E.faecium.
+
+![MUMmerplot](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/mummer_output.png)
 
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
