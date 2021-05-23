@@ -83,6 +83,17 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
 
+#Extra Analyses
+
+## Genome Assembly with Illumina and Nanopore reads
+- Illumina is a short read sequencing technology which is the most widely used sequencing technology used today due to its cost and accuracy.
+- Oxford Nanopore is one of the new long read sequencing technologies which has a 5-10% error rate.
+- A combination of both kinds of sequencing technologies can give us more accurate bases and in turn, improve the quality of the genome assembly.
+
+
+## Assembly Evaluation (Extra steps)
+- MUMmerplot used for extra assembly evaluation.
+
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
