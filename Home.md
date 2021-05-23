@@ -98,6 +98,9 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 
 ![MUMmerplot](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/mummer_output.png)
 
+- As we can see, the solid red line covers a large chunk of our reference and query sequences, which means that our assembled genome is largely accurate. The red dots show possible alternate bases than can exist. 
+- MUMmerplot can also be used for identifying SNP's between closely related genomes.
+
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
 - Assembly evaluation with MUMmerplot (Output in mummer_output.txt). Downloaded genome with wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Enterococcus_faecium/representative/GCF_010120755.1_ASM1012075v1/GCF_010120755.1_ASM1012075v1_genomic.fna.gz. In the file mummer_output.txt
