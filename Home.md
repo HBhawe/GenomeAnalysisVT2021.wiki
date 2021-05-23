@@ -52,6 +52,10 @@
 ![Quast report](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG)
 - As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
+<p align="center">
+  <img width="460" height="300" src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG">
+</p>
+
 ## Assembly annotation
 - Structural and functional annotation is a necessary component of genome analysis in order to find out the functions of certain genes, and using these to reach necessary conclusions about gene expression.
 - Prokka was used to annotate the assembly; it auto-detects the organism as bacteria.
