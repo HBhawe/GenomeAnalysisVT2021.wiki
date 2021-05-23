@@ -105,8 +105,6 @@
 - The program _Spades.py_ was used to create the assembly. It automatically reads and corrects errors before assembling the genome.
 - To double check this assembly, quast was used to perform a quality assessment on the hybrid assembly.
 
-![Hybrid Assembly Quality](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG)
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG">
 </p>
