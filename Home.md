@@ -33,6 +33,9 @@
 
 ***
 # Goals
+
+- The main goal of this project is to find out the differential expression of the E.faecium bacterium and to find out which genes are responsible for increased growth.
+- It is also very necessary to prove the reproducibility of papers in order to further research and get more accurate data as aspiring bioinformaticians.
 ***
 # Basic Analyses
 
