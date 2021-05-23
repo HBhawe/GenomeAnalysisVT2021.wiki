@@ -30,6 +30,7 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 # Basic Analyses
 
 ## Genome Assembly with Pacbio Reads
+- Pacbio reads are accurate long reads which are the most widely used new sequencing technologies. It is theoretically possible to sequence an entire bacterial genome in one read, but it is preferred to sequence multiple reads to improve overall accuracy.
 - Software used was Canu. It takes in the raw fastq reads, corrects them, trims them and then assembles the relevant genome.
 - Correct, trim and assembly with Canu (preprocessing step)
 - This counts as the preprocessing step of the data, wherein we have to verify the integrity and accuracy of the data before we proceed with our research problem, in order to get the most accurate results.
@@ -72,6 +73,8 @@ Welcome to the GenomeAnalysisVT2021 wiki!
 - On further analysis, we can see how many genes are up-regulated and down-regulated based on their log Fold change value as well as the p-test statistic.
 - The log fold change statistic tells us the characteristic of the gene based on its gene count i.e. if we set the untreated as the reference, a positive value means that it is up-regulated in the treated data.
 - The p-test is used to filter out the genes which have significance based on a p-value of either 0.05 or 0.1 based on the research being conducted.
+
+![DESeq filtered result based on p-value < 0.05](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Deseq_result.PNG)
 
 ### 1. PacBio:
 - Assembly evaluation with Quast (alternatively can use MUMmertools with reference genome download)
