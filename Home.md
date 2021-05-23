@@ -156,6 +156,21 @@ those?
   - My assembly is less accurate than the reference assembly, which is expected. The software used, the settings for the respective software as well as a degree of 'randomness' can contribute to having differing assemblies.
 - Why do you think your assembly is better/worse than the public one?
   - My assembly is worse than the public one available because in order to be publicly available, an assembly has to go through various checks to make sure it meets all criteria to publish it. Errors in software used can also create 'worse' assemblies.
+
+### Annotation
+- What types of features are detected by the software? Which ones are more reliable
+a priori?
+  - Features from coding sequences like exons, tRNA's and rRNA's. For the features it identifies, it provides an accession number for the relevant database as well as a tag if it is ab-initio. It also provides a name/function for the predicted protein.
+- How many features of each kind are detected in your contigs? Do you detect the
+same number of features as the authors? How do they differ?
+  - There are hundreds of CDS features, including exons and predicted hypothetical proteins. There are only a few predicted tRNA's and rRNA's. It is close to the same amount as the authors but the authors have less hypothetical proteins in their annotation.
+- How many genes are annotated as ‘hypothetical protein’? Why is that so? How
+would you tackle that problem?
+  - A large number of genes are tagged as hypothetical proteins. It might be as there may not an adequately research 
+- How can you evaluate the quality of the obtained functional annotation?
+- How comparable are the results obtained from two different structural annotation
+softwares?
+Homology
 ***
 # Conclusion & Discussion
 - In conclusion, we can see that in this project, I got an equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
