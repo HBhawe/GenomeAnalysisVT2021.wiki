@@ -148,9 +148,17 @@ What is this step doing?
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
   - I cannot see any other letters except AGTC in my assembly.
+
+### Assembly evaluation
+- What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+  - N50 is a type of quality measure such that it is the length of the largest contig which covers atleast 50% of the bases in the assembly. Similarly N90 means 90% coverage. They help us in estimating the quality of the assembly by showing us how many 'large' contigs we have. This tells us how our sequence data is stored and how accurate it can be. The best measure to summarise the quality of the assembly is a combination of multiple measures i.e. N50, longest contig and L50, along with %GC content.
+- How does your assembly compare with the reference assembly? What can have caused the differences?
+  - My assembly is less accurate than the reference assembly, which is expected. The software used, the settings for the respective software as well as a degree of 'randomness' can contribute to having differing assemblies.
+- Why do you think your assembly is better/worse than the public one?
+  - My assembly is worse than the public one available because in order to be publicly available, an assembly has to go through various checks to make sure it meets all criteria to publish it. Errors in software used can also create 'worse' assemblies.
 ***
 # Conclusion & Discussion
-- In conclusion, we can see that in this project, I got a equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
+- In conclusion, we can see that in this project, I got an equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
 - Biologically speaking. we can see that there is differential expression taking place between the Human serum and the BH medium, which further can be used to pinpoint the genes getting up- and down-regulated. The TN-seq data can be used for this purpose so that as researchers we can see the exact genes responsible for excess growth and apply this knowledge to prevent E.faecium from opportunistically attacking immunocompromised patients.
 - This research can be very valuable in medical fields and should be encouraged.
 - Trying to reproduce the steps as described in the paper has given me valuable experience in how a modern bioinformatics workflow is like.
