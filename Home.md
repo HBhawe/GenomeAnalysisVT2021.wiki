@@ -22,19 +22,16 @@
 
 * _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?_
   - The timeframe for the project is roughly a month and a half including processing, evaluation and analysis. The Quality checks, trimming and assembly should be done by the 1st deadline so as to ensure ample time to run any extra analyses and evaluate results. The software stage should be over within a month so as to ensure atleast 15 days for analysis and evalation of data.
-***
-
-
-
 
 * _What types of data will you be handling? How much space do you need in order tostore the data? (You might not know that in advance, but pay attention to this as you work and manage your available space!)_
-- There will be a lot of sequence data, single and paired end, which are to be organized and run analyses on. Space required will be high due to the big sizes of the genomic files.
+  - There will be a lot of sequence data, single and paired end, which are to be organized and run analyses on. Space required will be high due to the big sizes of the genomic files.
 
 
 * _How will you organize your data? (see “Project Organization”)_
-- All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
-- Appropriate file trees for the project folders have been provided in the code section of this github repository under the file_tree folder.
+  - All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
+  - Appropriate file trees for the project folders have been provided in the code section of this github repository under the file_tree folder.
 
+***
 # Goals
 
 # Basic Analyses
