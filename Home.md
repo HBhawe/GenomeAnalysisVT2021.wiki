@@ -124,7 +124,20 @@
 > These questions have been answered depending on the software used.
 
 
-### Assembly
+-Assembly
+  - What information can you get from the plots and reports given by the assembler (if
+you get any)?
+  - What intermediate steps generate informative output about the assembly?
+  - How many contigs do you expect? How many do you obtain?
+  - What is the difference between a ‘contig’ and a ‘unitig’?
+  - What is the difference between a ‘contig’ and a ‘scaffold’?
+  - What are the k-mers? What k-mer(s) should you use? What are the problems and
+benefits of choosing a small kmer? And a big k-mer?
+  - Some assemblers can include a read-correction step before doing the assembly.
+What is this step doing?
+  - How different do different assemblers perform for the same data?
+  - Can you see any other letter apart from AGTC in your assembly? If so, what are
+those?
 ***
 # Conclusion & Discussion
 - In conclusion, we can see that in this project, I got a equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
