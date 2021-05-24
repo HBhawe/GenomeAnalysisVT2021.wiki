@@ -60,6 +60,8 @@
   <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG">
 </p>
 - As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
+- Using the above-mentioned statistics, we can say that there are acceptable values for most of the parameters like N50, %GC and #N's per 100kbp, which is a data integrity statistics for uncalled bases.
+- We can then proceed with further steps. 
 
 ## Assembly annotation
 - Structural and functional annotation is a necessary component of genome analysis in order to find out the functions of certain genes, finding structural elements of the genome, and using these to reach necessary conclusions about gene expression.
