@@ -30,6 +30,8 @@
 * _How will you organize your data? (see “Project Organization”)_
   - All metadata needs to kept to ensure the best reproducibility possible, with structured and clear data and in non-proprietary formats. Consistency is key. The names for files should be as informative as possible, and spaces should be avoided.
   - Appropriate file trees for the project folders have been provided in the code section of this github repository under the file_tree folder.
+  - All slurm files have been saved in a separate metadata folder to provide detailed logs about all the processes used and any warnings that may occur.
+  - Every step of the workflow has its own dedicated folder with intermediate files included and labeled in a way that is easy to understand.
 
 ***
 # Goals
