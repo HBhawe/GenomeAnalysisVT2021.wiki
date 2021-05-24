@@ -36,8 +36,9 @@
 ***
 # Goals
 
-- The main goal of this project is to find out the differential expression of the E.faecium bacterium and to find out which genes are responsible for increased growth in enriched medium.
+- The main goal of this project is to find out the differential expression of the E. faecium bacterium and to find out which genes are responsible for increased growth in enriched medium.
 - It is also very necessary to test the reproducibility of papers in order to further research and get more accurate data as an aspiring bioinformatician.
+- To see whether the genes responsible can be used as drug targets to prevent opportunistic infections by E. faecium.
 ***
 
 # Basic Analyses
