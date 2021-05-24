@@ -130,7 +130,7 @@
 
 # Software-related Questions
 > These questions have been answered depending on the software used.
-> Questions may have been removed depending on their relevance to the choice of software used.
+> Questions may have been removed depending on their relevance to the choice of software used as well as the research conducted.
 
 
 ### DNA Assembly
