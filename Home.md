@@ -89,29 +89,34 @@
 
 ## RNA-seq alignment against assembly
 - Before aligning the RNA-seq reads, the assembled genome needs to be indexed. This is done to ensure that the workflow is more efficient. Instead of going through the whole genomic file, which can be very large in size, an indexed genome creates multiple files which make it easier to access the genomic features. This is done through BWA (software).
-- Aligning the RNA-seq reads to the assembled genome through bwa-mem. This creates bam files, which further need to be indexed.
+- Aligning the RNA-seq reads to the assembled genome through bwa-mem. 
+- The default output of bwa mem is a SAM file, which is a highly inefficient way of storing sequence data, so we need to use the bash piping operator (>) to create a BAM out-file instead as it saves a lot of storage space.
+- These bam files then need to be indexed as they are still fairly large, so samtools index is used again to create .bai files which are BAM indexes.
 - The indexing of the alignment files has to be done for further steps in the workflow.
 
 ## Differential expression analysis
 - Differential expression analysis is a method to find up-regulation and down-regulation of genes, through which we can find the phenotypic changes between organisms and how they are expressed.
-- Gene counts are needed to check the differential expression; HTSEQ takes us in the input files from the RNA read alignment and uses those to output a file with the counts of genes in the RNA reads.
-- These gene counts are important as they help us compare the two test groups: treated (Serum) and untreated (BH).
+- Gene counts are needed to check the differential expression; HTSEQ takes us in the input files from the RNA read alignment and uses those to output a file with the counts of genes in the RNA reads. HTSEQ uses the indexed bam files for the RNA read alignment step and creates files that have been piped into .txt files to preserve storage space as well as make it easier to process.
+- These gene counts are important as they help us compare the two test groups: untreated (Serum) and treated (BH).
 - The gene count files are used by the R package DESeq2 to create plots and statistics about differentially expressed genes.
 - On further analysis, we can see how many genes are up-regulated and down-regulated based on their log Fold change value as well as the p-test statistic.
 - The log fold change statistic tells us the characteristic of the gene based on its gene count i.e. if we set the untreated as the reference, a positive value means that it is up-regulated in the treated data.
 - The p-test is used to filter out the genes which have significance based on a p-value of either 0.05 or 0.1 based on the research being conducted.
+- Furthermore, the log2FoldChange statistic  and a statistic called the q-value (False Positive prevention) can be used to filter out significant genes as well.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Deseq_result.PNG">
 </p>
 
 - As we can see from the DESeq result, 39% of the genes are up-regulated while 39% of the genes are down-regulated and the remaining genes stay at the same level of expression.
-- In the paper, the researchers have chosen values of log2FoldChange >2 or <0.5 to test for significance along with q-value<0.001. 
-- In my analysis, if I choose values of log2FoldChange > 2.0, I get 362 significantly expressed genes. On further analysis, we can get closer values as what the researchers have chosen.
+- In the paper, the researchers have chosen values of log2FoldChange > 2 or < 0.5 to test for significance along with q-value<0.001. 
+- In my analysis, if I choose values of log2FoldChange > 2.0, I get 362 significantly expressed genes. On further finetuning, we can get closer values as what the researchers have chosen.
 - We can graph these values to give a more easier way to understand the data.
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
 
+- The blue dots in the plot are the genes that are seen as significant based on the p-test. The up- and down-regulated genes are nearly equal as seen in the plot. The grey dots are 'noise' and are those genes which do not pass the p-test statistic for significance.
+- There are more steps we can take to modify this plot, where the researcher can click the dot and it provides with that gene name.
 - If the TN-seq data was analysed for expression, it would be easier to pinpoint the genes responsible for growth and pathogenesis.
 ***
 
