@@ -34,20 +34,24 @@
 ***
 # Goals
 
-- The main goal of this project is to find out the differential expression of the E.faecium bacterium and to find out which genes are responsible for increased growth.
-- It is also very necessary to prove the reproducibility of papers in order to further research and get more accurate data as aspiring bioinformaticians.
+- The main goal of this project is to find out the differential expression of the E.faecium bacterium and to find out which genes are responsible for increased growth in enriched medium.
+- It is also very necessary to test the reproducibility of papers in order to further research and get more accurate data as an aspiring bioinformatician.
 ***
+
 # Basic Analyses
 
 ## Genome Assembly with Pacbio Reads
-- Pacbio reads are accurate long reads which are the most widely used new sequencing technologies. It is theoretically possible to sequence an entire bacterial genome in one read, but it is preferred to sequence multiple reads to improve overall accuracy.
+- Pacbio reads are accurate long reads which are the one of most widely used 3rd generation sequencing technologies. It is theoretically possible to sequence an entire bacterial genome in one read, but it is preferred to sequence multiple reads to improve overall accuracy.
 - Software used was Canu. It takes in the raw fastq reads, corrects them, trims them and then assembles the relevant genome.
-- Correct, trim and assembly with Canu (preprocessing step)
+- We do this to avoid any discrepancies in our workflow, to test the accuracy and integrity of the sequence data and fix any wrong base-calling that occurs during sequencing. We also use this to remove adapter sequences that are added to the sample when it is being sequenced.
 - This counts as the preprocessing step of the data, wherein we have to verify the integrity and accuracy of the data before we proceed with our research problem, in order to get the most accurate results.
 
 ## Assembly Evaluation
 - Software: Quast.
-- Reads in the assembled genome and creates multiple file with detailed statistics about the genome.
+- Reads in the assembled genome and creates multiple files with detailed statistics about the genome.
+- We can use this software to view the quality statistics of the assembly in various formats like html, pdf, txt and tsv.
+- It contains various statistical parameters to show the quality of the assembly like N50, N75, %GC, no.of contigs, etc.
+- Using these statistics, we can conclude whether the assembly is good or bad and proceed further.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Quast.PNG">
@@ -55,13 +59,14 @@
 - As we can see, the assembled genome has 9 contigs and a %GC content of 37.77%.
 
 ## Assembly annotation
-- Structural and functional annotation is a necessary component of genome analysis in order to find out the functions of certain genes, and using these to reach necessary conclusions about gene expression.
+- Structural and functional annotation is a necessary component of genome analysis in order to find out the functions of certain genes, finding structural elements of the genome, and using these to reach necessary conclusions about gene expression.
 - Prokka was used to annotate the assembly; it auto-detects the organism as bacteria.
 - It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
+- Prokka also stores the output in a multitude of other formats, which can be chosen by the researcher for a closer look.
 
 ## Synteny comparison
 - Synteny is defined as the collinearity of genes across closely related genomes i.e. if they are in the same/similar position on the genome.
-- For synteny comparison, we have to check the genome against a closely related genome.
+- For synteny comparison, we have to check the genome against a closely related genome, as the closest comparison we can get phylogenetically is to check a close genome and see how they differ evolutionarily.
 - For this analysis, _Enterococcus Durans_ was chosen based on the NCBI Taxonomy Browser. An alternative organism that can be chosen is _Enterococcus Faecalis_.
 - To run command-line BLAST, we need to create a database for the sequence that is to be used as a reference. This is done through the "_makeblastdb_" command with the in-file being the assembled genome.
 - The query sequence of _Enterococcus Durans_ was downloaded through the NCBI FTP platform.
@@ -189,7 +194,7 @@ against a particular sequence?
 
 ### Mapping
 - What percentage of your reads map back to your contigs? Why do you think that is?
-  - BWA does not give advanced statistics like this, but it can give us read statistics. It read in nearly 3Mb of reads according to the log file. 3Mb is almost 95% of my assembled genome.
+  - BWA does not give advanced statistics like this, but it can give us read statistics. It read in nearly 3Mb of reads according to the log file. 3Mb is almost 95% of my assembled genome. If we use samtools flagstat, I can see that my reads cover ~98% of the assembled genome.
 - What potential issues can cause mRNA reads not to map properly to genes in the
 chromosome? Do you expect this to differ between prokaryotic and eukaryotic
 projects?
@@ -198,9 +203,11 @@ projects?
   - One of my RNA reads covers nearly 75% of my sequence. So only a few reads can map to the genes.
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
-  - As we are using long read sequencing (PacBio), there might be discrepancies in read mapping due to the way it works. There might be sections that are missed.
+  - As we are using long read sequencing (PacBio), there might be discrepancies in read mapping due to the way it works. There might be sections that are missed. Pacbio has a 5-10% error rate so there are reads in this data that may be wrong.
 - What do you interpret from your read coverage differences across the genome?
+  - 
 - Do you see big differences between replicates?
+  - There a couple of technical replicates for both samples from Serum and rich medium. There are small differences between the read coverage of replicates like in the order of 0.01 - 0.1%. I do not know what constitutes as a big difference in this type of data but 0.1% out of a 3Mb genome can be significant.
 
 ### Post-mapping analyses
 - What is the structure of a SAM file, and how does it relate to a BAM file?
