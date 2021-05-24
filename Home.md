@@ -223,9 +223,9 @@ projects?
   - One of my RNA reads covers nearly 75% of my sequence. So only a few reads can map to the genes.
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
-  - As we are using long read sequencing (PacBio), there might be discrepancies in read mapping due to the way it works. There might be sections that are missed. Pacbio has a 5-10% error rate so there are reads in this data that may be wrong.
+  - As we are using long read sequencing (PacBio), there might be discrepancies in read mapping due to the way it works. There might be sections that are missed. Pacbio has a ~15% error rate so there are reads in this data that may be wrong.
 - What do you interpret from your read coverage differences across the genome?
-  - 
+  - Read coverage differences may be caused due to the sequencing technologies used or errors in base calling. Assembler algorithms also might cause subtle differences between each read. A bigger cause for this may be the genome size.
 - Do you see big differences between replicates?
   - There a couple of technical replicates for both samples from Serum and rich medium. There are small differences between the read coverage of replicates like in the order of 0.01 - 0.1%. I do not know what constitutes as a big difference in this type of data but 0.1% out of a 3Mb genome can be significant.
 
