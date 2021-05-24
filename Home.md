@@ -256,9 +256,13 @@ DESeq do it?
 - What would you do to increase the statistical power of your expression analysis?
   - In order the increase the statistical power of my analysis, I would increase the number of biological replicates during the RNA reads phase in order to increase accuracy. More replicates would also mean that the RNA mapping would be better overall.
 ***
+
 # Conclusion & Discussion
-- In conclusion, we can see that in this project, I got an equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. softwares, time constraints, processing power, etc.
+- In conclusion, we can see that in this project, I got an equal amount of up-regulated and down-regulated genes (39%) as compared to the 27% in the paper. This proves that it is difficult to produce the exact same results as academic works, due to the amount of factors involved i.e. software used, time constraints, processing power, etc.
+- The parameters used to filter the data are also different. I have used just the p-test, but I can use the log2FoldChange parameter to further filter the data to be more statistically powerful which will allow us to be more consistent with the research paper.
 - Biologically speaking. we can see that there is differential expression taking place between the Human serum and the BH medium, which further can be used to pinpoint the genes getting up- and down-regulated. The TN-seq data can be used for this purpose so that as researchers we can see the exact genes responsible for excess growth and apply this knowledge to prevent E.faecium from opportunistically attacking immunocompromised patients.
 - This research can be very valuable in medical fields and should be encouraged.
 - Trying to reproduce the steps as described in the paper has given me valuable experience in how a modern bioinformatics workflow is like.
+- I have learned a lot about how modern bioinformatics workflows function and how HPC clusters can be used to efficiently perform all the required processes in the correct manner and with a lot of troubleshooting.
+- I personally think that troubleshooting errors is also a skill that must be learned by applying theoretical knowledge to practical applications.
 ***
