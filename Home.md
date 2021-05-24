@@ -98,6 +98,8 @@
 ![DESeq filtered result based on p-value < 0.05](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Deseq_result.PNG)
 
 - As we can see from the DESeq result, 39% of the genes are up-regulated while 39% of the genes are down-regulated and the remaining genes stay at the same level of expression.
+- In the paper, the researchers have chosen values of log2FoldChange >2 or <0.5 to test for significance along with q-value<0.001. 
+- In my analysis, if I choose values of log2FoldChange > 2.0, I get 362 significantly expressed genes. On further analysis, we can get closer values as what the researchers have chosen.
 - We can graph these values to give a more easier way to understand the data.
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
