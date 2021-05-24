@@ -62,7 +62,7 @@
 - Structural and functional annotation is a necessary component of genome analysis in order to find out the functions of certain genes, finding structural elements of the genome, and using these to reach necessary conclusions about gene expression.
 - Prokka was used to annotate the assembly; it auto-detects the organism as bacteria.
 - It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
-- Prokka also stores the output in a multitude of other formats, which can be chosen by the researcher for a closer look.
+- Prokka also stores the output in a multitude of other formats, which can be used by the researcher for a closer look.
 
 ## Synteny comparison
 - Synteny is defined as the collinearity of genes across closely related genomes i.e. if they are in the same/similar position on the genome.
@@ -99,6 +99,7 @@
 
 ![Plot of DESeq data](https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Rplot_Deseq.png)
 
+- If the TN-seq data was analysed for expression, it would be easier to pinpoint the genes responsible for growth and pathogenesis.
 ***
 
 # Extra Analyses
@@ -129,6 +130,7 @@
 
 # Software-related Questions
 > These questions have been answered depending on the software used.
+> Questions may have been removed depending on their relevance to the choice of software used.
 
 
 ### DNA Assembly
