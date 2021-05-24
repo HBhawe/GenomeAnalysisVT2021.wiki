@@ -133,6 +133,9 @@
   <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/Hybrid_quality.PNG">
 </p>
 
+- As per the report, it has a high N50 and the %GC content is the same as the PacBio reads. 
+- On further inspection, we can see that the assembly has a high N75 and L75 value. This means that there is 1 read that covers atleast 75% of the assembly and L75 has a value of 3 which further says that there are 3 reads that cover atleast 75% of the bases in the assembly. 
+
 ## Assembly Evaluation (Extra steps)
 - MUMmerplot used for extra assembly evaluation.
 - It tells us how the genome assembly for PacBio reads compares to a reference genome for E.faecium.
