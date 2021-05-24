@@ -69,6 +69,10 @@
 - It predicts tRNA's, mRNA's and tmRNA's and stores the annotation in a custom GFF file. This GFF file contains the gene predictions with a locus tag and the size in base pairs.
 - Prokka also stores the output in a multitude of other formats, which can be used by the researcher for a closer look.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HBhawe/GenomeAnalysisVT2021/main/images/GFF_file.PNG">
+</p>
+
 ## Synteny comparison
 - Synteny is defined as the collinearity of genes across closely related genomes i.e. if they are in the same/similar position on the genome.
 - For synteny comparison, we have to check the genome against a closely related genome, as the closest comparison we can get phylogenetically is to check a close genome and see how they differ evolutionarily.
